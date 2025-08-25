@@ -1,75 +1,237 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Your Name | Portfolio</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-</head>
-<body class="bg-gray-50 text-gray-800 font-sans">
-  <!-- Navbar -->
-  <header class="bg-white shadow sticky top-0 z-50">
-    <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
-      <h1 class="text-xl font-bold">Your Name</h1>
-      <nav class="space-x-6">
-        <a href="#about" class="hover:text-blue-500">About</a>
-        <a href="#projects" class="hover:text-blue-500">Projects</a>
-        <a href="#contact" class="hover:text-blue-500">Contact</a>
-      </nav>
-    </div>
-  </header>
+<html lang="en" data-theme="halloween">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alvin Septiano | Portfolio</title>
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- DaisyUI -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@3.8.0/dist/full.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+  </head>
 
-  <!-- Hero Section -->
-  <section class="max-w-5xl mx-auto px-6 py-20 text-center">
-    <h2 class="text-4xl font-bold mb-4">Hi, I’m <span class="text-blue-600">Your Name</span></h2>
-    <p class="text-lg text-gray-600 mb-6">A passionate <strong>developer</strong> who loves building things with code.</p>
-    <a href="#projects" class="px-6 py-3 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700">See My Work</a>
-  </section>
+  <body class="font-sans">
+    <!-- Navbar -->
+    <header class="navbar bg-base-100 top-0 z-50 max-w-5xl mx-auto px-6">
+      <div class="flex-1"></div>
+      <div class="flex-none gap-2">
+        <nav class="hidden md:flex gap-4">
+          <a href="#contact" class="btn btn-ghost">Contact</a>
+          <a
+            href="assets/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-accent"
+          >
+            CV
+          </a>
+        </nav>
+      </div>
+    </header>
 
-  <!-- About -->
-  <section id="about" class="max-w-5xl mx-auto px-6 py-16">
-    <h3 class="text-2xl font-bold mb-6">About Me</h3>
-    <p class="text-gray-700 leading-relaxed">
-      Write a short introduction about yourself here. Talk about your skills, interests, and what makes you stand out.
-    </p>
-  </section>
+    <!-- Hero Section -->
+    <section class="max-w-5xl mx-auto px-6 py-20 text-center">
+      <h2 class="text-4xl font-bold mb-4">
+        Hi, I’m <span class="text-primary">Alvin Septiano 👋</span>
+      </h2>
+      <p class="text-lg opacity-80 mb-6">
+        A passionate <strong>developer</strong> who loves building things with
+        code.
+      </p>
+      <a href="#projects" class="btn btn-primary">See My Work</a>
+    </section>
 
-  <!-- Projects -->
-  <section id="projects" class="bg-gray-100 py-16">
-    <div class="max-w-5xl mx-auto px-6">
-      <h3 class="text-2xl font-bold mb-10 text-center">Projects</h3>
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-        <!-- Project Card -->
-        <div class="bg-white shadow rounded-xl overflow-hidden hover:shadow-lg transition">
-          <img src="https://via.placeholder.com/600x400" alt="Project Screenshot" class="w-full h-40 object-cover">
-          <div class="p-4">
-            <h4 class="font-bold text-lg mb-2">Project Title</h4>
-            <p class="text-gray-600 text-sm mb-4">Short description of your project.</p>
-            <a href="#" class="text-blue-600 hover:underline">View Project →</a>
+    <section id="tech" class="max-w-5xl mx-auto px-6 py-16 text-center">
+      <h3 class="text-2xl font-bold mb-6">Tech I Use</h3>
+      <div class="flex flex-wrap justify-center gap-6">
+        <div class="tooltip" data-tip="Rust">
+          <img
+            src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/rust.svg"
+            alt="Rust"
+            class="w-12 h-12"
+            style="filter: invert(1)"
+          />
+        </div>
+        <div class="tooltip" data-tip="Zig">
+          <img
+            src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/zig.svg"
+            alt="Zig"
+            class="w-12 h-12"
+            style="filter: invert(1)"
+          />
+        </div>
+        <div class="tooltip" data-tip="TailwindCSS">
+          <img
+            src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/tailwindcss.svg"
+            alt="TailwindCSS"
+            class="w-12 h-12"
+            style="filter: invert(1)"
+          />
+        </div>
+        <div class="tooltip" data-tip="Godot">
+          <img
+            src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/godotengine.svg"
+            alt="Godot"
+            class="w-12 h-12"
+            style="filter: invert(1)"
+          />
+        </div>
+        <div class="tooltip" data-tip="Laravel">
+          <img
+            src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/laravel.svg"
+            alt="Laravel"
+            class="w-12 h-12"
+            style="filter: invert(1)"
+          />
+        </div>
+        <div class="tooltip" data-tip="React">
+          <img
+            src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/react.svg"
+            alt="React"
+            class="w-12 h-12"
+            style="filter: invert(1)"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="bg-base-200 py-16">
+      <div class="max-w-5xl mx-auto px-6">
+        <h3 class="text-2xl font-bold mb-10 text-center">Projects</h3>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Project Card -->
+          <div class="card bg-base-100 shadow-xl">
+            <figure>
+              <img src="assets/saw.png" alt="Project Screenshot" />
+            </figure>
+            <div class="card-body">
+              <h4 class="card-title">Simple Additive Weighting</h4>
+              <p>Tool for calculate SAW.</p>
+              <div class="card-actions justify-end">
+                <a
+                  href="https://github.com/alvinseptiano/spk"
+                  class="btn btn-primary"
+                  >View Project</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card -->
+          <div class="card bg-base-100 shadow-xl">
+            <figure>
+              <img src="assets/lendabook.png" alt="Project Screenshot" />
+            </figure>
+            <div class="card-body">
+              <h4 class="card-title">Lend A Book</h4>
+              <p>
+                Lend a Book is a program designed to help library managers
+                organize books easily.
+              </p>
+              <div class="card-actions justify-end">
+                <a
+                  href="https://github.com/UNPAM-04TPLP02/LendABook"
+                  class="btn btn-primary"
+                  >View Project</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card -->
+          <div class="card bg-base-100 shadow-xl">
+            <figure>
+              <img src="assets/encrypt.png" alt="Project Screenshot" />
+            </figure>
+            <div class="card-body">
+              <h4 class="card-title">ChaCha20-Poly1305 Encryption</h4>
+              <p>
+                Program for encrypt and decrypt files with Chacha20-Poly1350.
+              </p>
+              <div class="card-actions justify-end">
+                <a
+                  href="https://github.com/alvinseptiano/encrypt-it-web"
+                  class="btn btn-primary"
+                  >View Project</a
+                >
+              </div>
+            </div>
           </div>
         </div>
-
-        <!-- Duplicate the card for more projects -->
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Contact -->
-  <section id="contact" class="max-w-5xl mx-auto px-6 py-16">
-    <h3 class="text-2xl font-bold mb-6">Get in Touch</h3>
-    <p class="text-gray-700 mb-6">I’m always open to new opportunities and collaborations. Feel free to reach out!</p>
-    <a href="mailto:youremail@example.com" class="px-6 py-3 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700">Email Me</a>
-  </section>
+    <!-- Contact -->
+    <section id="contact" class="max-w-5xl mx-auto px-6 py-16 text-center">
+      <h3 class="text-2xl font-bold mb-6">Get in Touch</h3>
+      <p class="opacity-80 mb-6">
+        I’m always open to new opportunities and collaborations. Feel free to
+        reach out!
+      </p>
+      <a href="mailto:spazmantiz@gmail.com" class="btn btn-secondary"
+        >Email Me</a
+      >
+    </section>
 
-  <!-- Footer -->
-  <footer class="bg-gray-800 text-gray-300 py-6 mt-12">
-    <div class="max-w-5xl mx-auto px-6 flex justify-between items-center">
-      <p>&copy; 2025 Your Name</p>
-      <div class="space-x-4">
-        <a href="https://github.com/yourusername" class="hover:text-white">GitHub</a>
-        <a href="https://linkedin.com/in/yourusername" class="hover:text-white">LinkedIn</a>
+    <!-- Footer -->
+    <footer class="footer bg-base-300 text-base-content p-6">
+      <div
+        class="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center w-full"
+      >
+        <p>&copy; 2025 Alvin Septiano</p>
+        <div class="flex gap-4 mt-4 md:mt-0">
+          <a
+            target="_blank"
+            rel="noopener noreferrer"
+            href="https://github.com/alvinseptiano"
+            class="btn btn-sm btn-ghost flex items-center gap-2"
+            aria-label="GitHub"
+          >
+            <img
+              src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/github.svg"
+              alt="GitHub"
+              class="w-5 h-5"
+              style="filter: invert(1)"
+            />
+            GitHub
+          </a>
+          <a
+            target="_blank"
+            rel="noopener noreferrer"
+            href="https://bsky.app/profile/spazmantiz.bsky.social"
+            class="btn btn-sm btn-ghost flex items-center gap-2"
+            aria-label="Bluesky"
+          >
+            <img
+              src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/bluesky.svg"
+              alt="Bluesky"
+              class="w-5 h-5"
+              style="filter: invert(1)"
+            />
+            Bluesky
+          </a>
+          <a
+            target="_blank"
+            rel="noopener noreferrer"
+            href="https://x.com/spazmantiz"
+            class="btn btn-sm btn-ghost flex items-center gap-2"
+            aria-label="Twitter"
+          >
+            <img
+              src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/x.svg"
+              alt="Twitter"
+              class="w-5 h-5"
+              style="filter: invert(1)"
+            />
+            Twitter
+          </a>
+        </div>
       </div>
-    </div>
-  </footer>
-</body>
+    </footer>
+  </body>
 </html>
