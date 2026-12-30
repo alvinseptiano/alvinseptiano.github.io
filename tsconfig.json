@@ -7,7 +7,7 @@
     "skipLibCheck": true,
     "types": ["@rsbuild/core/types", "node"],
     "useDefineForClassFields": true,
-
+    "module": "ESNext",
     /* modules */
     "moduleDetection": "force",
     "moduleResolution": "bundler",
@@ -17,7 +17,7 @@
 
     /* type checking */
     "noUnusedLocals": true,
-    "noUnusedParameters": true
+    "noUnusedParameters": true,
   },
-  "include": ["src"]
+  "include": ["src"],
 }
