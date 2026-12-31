@@ -5,9 +5,6 @@ import { pluginTailwindcss } from "@rsbuild/plugin-tailwindcss";
 // Docs: https://rsbuild.rs/config/
 export default defineConfig({
   theme: {
-    server: {
-      host: true, // or true
-    },
     extend: {
       fontFamily: {
         mono: ['"JetBrains Mono"', "monospace"],
@@ -21,5 +18,8 @@ export default defineConfig({
   html: {
     title: "Alvin Septiano",
     favicon: "./public/favicon.png",
+  },
+  server: {
+    host: true,
   },
 });
