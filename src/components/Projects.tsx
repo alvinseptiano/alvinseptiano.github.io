@@ -10,10 +10,10 @@ const projects: readonly CardProps[] = [
     url: "https://migration-rouge-three.vercel.app/",
   },
   {
-    img: "/portfolio.webp",
-    title: "Portfolio",
-    desc: "My personal website",
-    url: "https://example.com",
+    img: "/trigonometry.png",
+    title: "Trigonometry",
+    desc: "Simple trigonometry app",
+    url: "https://trigonometry-nine.vercel.app/",
   },
   {
     img: "/shop.webp",
