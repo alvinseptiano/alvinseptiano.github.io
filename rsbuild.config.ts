@@ -13,7 +13,7 @@ export default defineConfig({
   },
   plugins: [pluginReact(), pluginTailwindcss()],
   output: {
-    assetPrefix: "/alvinseptiano.github.io/",
+    assetPrefix: "/",
   },
   html: {
     title: "Alvin Septiano",
