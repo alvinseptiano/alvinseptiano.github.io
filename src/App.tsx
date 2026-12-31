@@ -161,7 +161,7 @@ export default function App() {
         {/* Introduction */}
         <section className="flex flex-col items-center gap-8 sm:flex-row">
           <img
-            src="/profile.webp"
+            src="/profile_picture.png"
             alt="Profile picture"
             className="aspect-square w-36 shrink-0 rounded-full border border-[#484848] object-cover sm:w-44"
           />
